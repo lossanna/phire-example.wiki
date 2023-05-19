@@ -1,6 +1,6 @@
 Welcome to the phire-example wiki!
 
-Pages are written using Markdown language.
+Pages are written using Markdown language (although you can change this with under Edit mode)
 
 Create a list:
 1. item 1
